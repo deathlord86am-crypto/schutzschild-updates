@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "4.0",
+  "versionCode": 19,
+  "versionName": "4.1",
   "apk": "Schutzschild.apk",
-  "sha256": "0106a08205b3d0403bb16db85a6b1f9f6277e6e5895797b882963953d008921e",
-  "size": 6447600,
-  "notes": "Erste Version mit vollautomatischen Updates. Enthält: Xiaomi-Hintergrundschutz, schnellere VPN-Verschlüsselung, Akku-Optimierungen, abgesicherte Play-Protect-Abfrage, bessere Bedienung mit Vorleseprogramm."
+  "sha256": "06b8f02e792e921e677161ae939b49749ae634c5694a6a7547b00f47bb77fd93",
+  "size": 6463984,
+  "notes": "Neu: Beim App-Scan kannst du auffällige Apps als „Ist harmlos“ markieren. Sie werden dann nicht mehr gemeldet – außer ihr Signierschlüssel ändert sich oder es taucht später ein echter Virenfund auf. Übersicht und „Wieder prüfen“ unten im Scanner."
 }
