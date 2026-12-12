@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "4.1",
+  "versionCode": 20,
+  "versionName": "4.2",
   "apk": "Schutzschild.apk",
-  "sha256": "06b8f02e792e921e677161ae939b49749ae634c5694a6a7547b00f47bb77fd93",
-  "size": 6463984,
-  "notes": "Neu: Beim App-Scan kannst du auffällige Apps als „Ist harmlos“ markieren. Sie werden dann nicht mehr gemeldet – außer ihr Signierschlüssel ändert sich oder es taucht später ein echter Virenfund auf. Übersicht und „Wieder prüfen“ unten im Scanner."
+  "sha256": "2c8157c979c0ba4fd26f54fe3148dd03f22c1e4efeb79e87d9ceb1562d9cad5c",
+  "size": 6464024,
+  "notes": "Neu: App-Datei prüfen und installieren in einem Schritt. Wählst du bei einer APK „Schutzschild“, startet die Prüfung sofort; ist die Datei sicher, fragt Schutzschild direkt, ob installiert werden soll. Bei Warnungen nur nach Rückfrage, bei Schadsoftware gar nicht."
 }
