@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "4.2",
+  "versionCode": 21,
+  "versionName": "4.3",
   "apk": "Schutzschild.apk",
-  "sha256": "2c8157c979c0ba4fd26f54fe3148dd03f22c1e4efeb79e87d9ceb1562d9cad5c",
+  "sha256": "0efa28a1ca2977b2c6333756e0ea67cf51145844679235bea48ce78803c52927",
   "size": 6464024,
-  "notes": "Neu: App-Datei prüfen und installieren in einem Schritt. Wählst du bei einer APK „Schutzschild“, startet die Prüfung sofort; ist die Datei sicher, fragt Schutzschild direkt, ob installiert werden soll. Bei Warnungen nur nach Rückfrage, bei Schadsoftware gar nicht."
+  "notes": "Korrektur: Die Anzeige unter „App-Update“ bleibt nicht mehr bei „wird installiert“ hängen. Neu: Knopf „Installation bestätigen“, wenn Android auf deine Bestätigung wartet."
 }
