@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "4.3",
+  "versionCode": 22,
+  "versionName": "4.4",
   "apk": "Schutzschild.apk",
-  "sha256": "0efa28a1ca2977b2c6333756e0ea67cf51145844679235bea48ce78803c52927",
-  "size": 6464024,
-  "notes": "Korrektur: Die Anzeige unter „App-Update“ bleibt nicht mehr bei „wird installiert“ hängen. Neu: Knopf „Installation bestätigen“, wenn Android auf deine Bestätigung wartet."
+  "sha256": "1159132b75c3c67916cdb6ecdecb4ea241b44a23de46c316a3032d9459d3c126",
+  "size": 6480408,
+  "notes": "Korrektur für Xiaomi: Das Android-Fenster „Aktualisieren“ wird jetzt zuverlässig angezeigt. Neu unter App-Update: Knopf „Xiaomi-Berechtigungen öffnen“ (Pop-up-Fenster im Hintergrund erlauben)."
 }
