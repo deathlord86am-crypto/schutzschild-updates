@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "4.4",
+  "versionCode": 23,
+  "versionName": "4.5",
   "apk": "Schutzschild.apk",
-  "sha256": "1159132b75c3c67916cdb6ecdecb4ea241b44a23de46c316a3032d9459d3c126",
-  "size": 6480408,
-  "notes": "Korrektur für Xiaomi: Das Android-Fenster „Aktualisieren“ wird jetzt zuverlässig angezeigt. Neu unter App-Update: Knopf „Xiaomi-Berechtigungen öffnen“ (Pop-up-Fenster im Hintergrund erlauben)."
+  "sha256": "38d9a42953074f77ec41be3acd8675005edfc9ba5fdc19c36d93628efe27a3cf",
+  "size": 5662275,
+  "notes": "Sicherheits-Update: Der eingebaute Verschlüsselungsbaustein (Bouncy Castle) wurde auf die neueste Version gebracht. Damit sind über 30 bekannte Sicherheitslücken geschlossen. Für dich ändert sich in der Bedienung nichts."
 }
